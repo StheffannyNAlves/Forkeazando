@@ -47,6 +47,12 @@ O projeto começou no terminal, ganhou persistência e uma campanha mais extensa
 
 Esses números descrevem o conteúdo cadastrado, não uma única partida: caminhos alternativos, condições e cenas de apoio fazem com que o jogador não veja tudo em um percurso. Os 44 ambientes também são compartilhados entre cenas no mesmo lugar; não há 165 ilustrações diferentes.
 
+### Por que a campanha foi ampliada
+
+A expansão da quantidade de cenas não teve como objetivo aumentar o volume de conteúdo por si só. A intenção narrativa foi dar mais profundidade à experiência universitária: permitir que situações, vínculos e decisões produzissem consequências em momentos posteriores, em vez de funcionarem como episódios isolados. As cenas adicionais sustentam ramificações, passagens de transição, conflitos e retomadas de acontecimentos ao longo dos oito capítulos.
+
+A estrutura também precisava comportar trajetórias acadêmicas distintas — iniciação científica, DTEC e percurso independente — sem reduzir essas possibilidades a uma escolha superficial no final. A expansão, portanto, está ligada à tentativa de representar percursos diferentes e suas consequências. O número de cenas é um resultado dessa decisão de design; não é, isoladamente, uma medida de profundidade ou qualidade narrativa.
+
 ## Como executar
 
 ### Requisitos

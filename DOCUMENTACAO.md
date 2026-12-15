@@ -288,6 +288,14 @@ O campus é fictício, mas procedimentos e conflitos foram revistos com atençã
 
 As ramificações 5A, 5B e 5C fazem parte do capítulo 5; não são três capítulos adicionais de uma campanha linear. O arquivo de greve também participa do fluxo compartilhado. A ordem em que esses arquivos aparecem na pasta não define a ordem da partida: o carregador considera `ordemGlobal`, e o roteamento decide o percurso.
 
+### Motivação para a expansão narrativa
+
+A ampliação da campanha foi uma decisão de design orientada à **profundidade da experiência**, não ao crescimento da contagem de cenas como finalidade isolada. A intenção foi fazer com que a vida universitária fosse percebida como uma trajetória contínua: acontecimentos apresentados em um capítulo poderiam alterar relações, recursos, possibilidades e interpretações em capítulos posteriores. Para isso, o roteiro precisava de espaço para desenvolver situações, consequências, transições e retomadas, sem concentrar toda a experiência em uma sequência linear curta.
+
+A expansão também permitiu representar percursos acadêmicos diferentes — iniciação científica, DTEC e atuação independente — e preservar suas particularidades até os dilemas técnicos e éticos e os desfechos profissionais. As escolhas acumuladas, os atributos, os relacionamentos e as flags conectam essas passagens. Assim, cenas adicionais cumprem funções narrativas e estruturais: algumas abrem alternativas, outras desenvolvem consequências ou dão contexto a mudanças de percurso. Nem todas precisam ser vistas na mesma partida.
+
+O crescimento de 22 cenas na primeira fase para 163 na segunda e 165 na versão final deve ser interpretado nesse contexto. A quantidade, sozinha, não demonstra qualidade narrativa; o critério relevante é se cada trecho contribui para caracterizar a trajetória, tornar consequências compreensíveis ou sustentar caminhos distintos. Essa é a justificativa de projeto para a expansão realizada.
+
 ### Trilhas e finais são decisões diferentes
 
 **IC, DTEC e Independente** representam caminhos vividos durante a graduação. Os **finais de carreira** atuais são resolvidos mais adiante, considerando evidências acumuladas, vínculos e escolhas.
